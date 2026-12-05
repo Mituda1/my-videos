@@ -3,6 +3,7 @@ import { MyComposition } from "./Composition";
 import { DURATION, FPS, WaterTips } from "./WaterTips";
 import { CAT_DURATION, CAT_FPS, CatPlay } from "./CatPlay";
 import { GUM_DURATION, GUM_FPS, GumShort } from "./GumShort";
+import { CAT3D_DURATION, CAT3D_FPS, CatModel } from "./CatModel";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -21,6 +22,14 @@ export const RemotionRoot: React.FC = () => {
         component={CatPlay}
         durationInFrames={CAT_DURATION}
         fps={CAT_FPS}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="CatModel"
+        component={CatModel}
+        durationInFrames={CAT3D_DURATION}
+        fps={CAT3D_FPS}
         width={1080}
         height={1920}
       />
